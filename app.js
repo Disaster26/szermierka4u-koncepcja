@@ -17,7 +17,7 @@ function step(el){var f=el.firstElementChild;if(!f)return el.clientWidth;var g=p
 document.querySelectorAll('.car').forEach(function(c){var tr=c.querySelector('.tr'),n=tr.children.length;drag(tr);if(n<2)return;
  var lc=document.createElement('span');lc.className='lc';c.appendChild(lc);
  var pv=document.createElement('button'),nx=document.createElement('button');
- pv.className='ar pv';nx.className='ar nx';pv.setAttribute('aria-label','Poprzednie zdjęcie');nx.setAttribute('aria-label','Następne zdjęcie');
+ pv.className='ar pv';nx.className='ar nx';pv.setAttribute('aria-label',(document.documentElement.lang=='en'?'Previous photo':'Poprzednie zdjęcie'));nx.setAttribute('aria-label',(document.documentElement.lang=='en'?'Next photo':'Następne zdjęcie'));
  pv.innerHTML='<svg viewBox="0 0 16 16"><path d="M10 2L4 8l6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>';
  nx.innerHTML='<svg viewBox="0 0 16 16"><path d="M6 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>';
  c.appendChild(pv);c.appendChild(nx);
@@ -35,6 +35,6 @@ document.querySelectorAll('.ctrl').forEach(function(c){var el=document.getElemen
  c.querySelector('.nx').onclick=function(){el.scrollBy({left:step(el),behavior:'smooth'})};});
 // mapa po przewinieciu
 var mp=document.getElementById('mapa');
-if(mp)new IntersectionObserver(function(es,o){if(es[0].isIntersecting){o.disconnect();var f=document.createElement('iframe');f.title='Mapa: ul. Krasińskiego 30B, Wrocław';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';f.src='https://www.google.com/maps?q=Krasi%C5%84skiego+30B,+Wroc%C5%82aw&z=16&output=embed';mp.appendChild(f)}},{rootMargin:'300px'}).observe(mp);
+if(mp)new IntersectionObserver(function(es,o){if(es[0].isIntersecting){o.disconnect();var f=document.createElement('iframe');f.title=(document.documentElement.lang=='en'?'Map: ul. Krasińskiego 30B, Wrocław':'Mapa: ul. Krasińskiego 30B, Wrocław');f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';f.src='https://www.google.com/maps?q=Krasi%C5%84skiego+30B,+Wroc%C5%82aw&z=16&output=embed';mp.appendChild(f)}},{rootMargin:'300px'}).observe(mp);
 var fm=document.getElementById('form');if(fm)fm.addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block'});
 })();
