@@ -3,7 +3,7 @@ var top=document.getElementById('top'),b=document.getElementById('burger'),nav=d
 function sc(){top.classList.toggle('on',scrollY>40)}addEventListener('scroll',sc,{passive:true});sc();
 b.addEventListener('click',function(){var o=document.body.classList.toggle('menu-on');b.setAttribute('aria-expanded',o)});
 nav.addEventListener('click',function(e){if(e.target.closest('a')){document.body.classList.remove('menu-on');b.setAttribute('aria-expanded','false')}});
-document.getElementById('rok').textContent=new Date().getFullYear();
+var rk=document.getElementById('rok');if(rk)rk.textContent=new Date().getFullYear();
 // przeciaganie mysza
 function drag(el){var d=false,x0,s0,m=0;
  el.addEventListener('mousedown',function(e){d=true;m=0;x0=e.pageX;s0=el.scrollLeft;el.classList.add('drag');e.preventDefault()});
@@ -28,13 +28,13 @@ document.querySelectorAll('.car').forEach(function(c){var tr=c.querySelector('.t
  tr.addEventListener('scroll',up,{passive:true});up();
  addEventListener('mouseup',function(){if(tr.classList.contains('drag'))return;setTimeout(function(){tr.scrollTo({left:i()*tr.clientWidth,behavior:'smooth'})},0)});
 });
-['arch','pas'].forEach(function(id){var el=document.getElementById(id);drag(el)});
+['arch','pas'].forEach(function(id){var el=document.getElementById(id);if(el)drag(el)});
 document.querySelectorAll('.row').forEach(drag);
-document.querySelectorAll('.ctrl').forEach(function(c){var el=document.getElementById(c.dataset.for);
+document.querySelectorAll('.ctrl').forEach(function(c){var el=document.getElementById(c.dataset.for);if(!el)return;
  c.querySelector('.pv').onclick=function(){el.scrollBy({left:-step(el),behavior:'smooth'})};
  c.querySelector('.nx').onclick=function(){el.scrollBy({left:step(el),behavior:'smooth'})};});
 // mapa po przewinieciu
 var mp=document.getElementById('mapa');
-new IntersectionObserver(function(es,o){if(es[0].isIntersecting){o.disconnect();var f=document.createElement('iframe');f.title='Mapa: ul. Krasińskiego 30B, Wrocław';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';f.src='https://www.google.com/maps?q=Krasi%C5%84skiego+30B,+Wroc%C5%82aw&z=16&output=embed';mp.appendChild(f)}},{rootMargin:'300px'}).observe(mp);
-document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block'});
+if(mp)new IntersectionObserver(function(es,o){if(es[0].isIntersecting){o.disconnect();var f=document.createElement('iframe');f.title='Mapa: ul. Krasińskiego 30B, Wrocław';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';f.src='https://www.google.com/maps?q=Krasi%C5%84skiego+30B,+Wroc%C5%82aw&z=16&output=embed';mp.appendChild(f)}},{rootMargin:'300px'}).observe(mp);
+var fm=document.getElementById('form');if(fm)fm.addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block'});
 })();

@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="canonical" href="https://wylinka-podglad.pl/szermierka4u-koncepcja/abc-szermierki">
+<title>ABC szermierki - pierwsze zajęcia z szermierki we Wrocławiu | szermierka4u</title>
+<meta name="description" content="ABC szermierki: jednorazowe 60-minutowe zajęcia dla początkujących we Wrocławiu. Ćwiczenia ze szpadą od pierwszej minuty, grupa od 4 osób, 50 zł/os.">
+<meta name="theme-color" content="#0e0e0f">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff2" href="fonts/saira-rdzen.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/manrope-rdzen.woff2" crossorigin>
+<style>
+@font-face{font-family:"Saira";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/saira-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013,U+2018-2019,U+201C-201E,U+2022,U+2026}
+@font-face{font-family:"Saira";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/saira-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/manrope-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B2,U+00B7,U+00BB,U+00D3,U+00D7,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026,U+20AC}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/manrope-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--ink:#0e0e0f;--ink2:#2b2d31;--mut:#5b6068;--red:#d0202a;--red-d:#a9151e;--bg:#fff;--gray:#f1f2f4;--line:#dcdfe4;--wrap:1240px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:Saira,Manrope,sans-serif;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.2vw,50px);font-weight:700}
+h3{font-size:21px;font-weight:700}
+p{margin:0 0 14px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--red);color:#fff;text-decoration:none;font:700 17px/1 Saira,sans-serif;letter-spacing:.01em;padding:18px 26px 18px 24px;border:0;cursor:pointer;clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,0 100%);transition:background .2s}
+.btn:hover{background:var(--red-d)}
+.btn svg{width:22px;height:10px}
+/* naglowek */
+.top{position:fixed;inset:0 0 auto;z-index:50;color:#fff;transition:background .25s,color .25s,box-shadow .25s}
+.top.on{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;max-width:1400px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{width:66px;height:31px;fill:currentColor}
+.logo b{font:700 21px/1 Saira,sans-serif;letter-spacing:-.01em}
+.logo small{display:block;font:500 12px/1.2 Manrope,sans-serif;opacity:.8;margin-top:3px}
+.nav{display:flex;align-items:center;gap:28px}
+.nav a{text-decoration:none;font-weight:600;font-size:15.5px}
+.nav a:not(.tel):hover{color:var(--red)}
+.nav .tel{display:inline-flex;align-items:center;gap:8px;border:1.5px solid currentColor;padding:9px 14px;font-weight:700}
+.nav .tel svg{width:15px;height:15px}
+.burger{display:none;background:none;border:0;color:inherit;width:46px;height:46px;padding:11px;margin-right:-11px;cursor:pointer}
+.burger span{display:block;height:2px;background:currentColor;margin:6px 0;transition:transform .25s,opacity .2s}
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;color:#fff;background:#3a3a3a}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,8,9,.88) 0%,rgba(8,8,9,.66) 34%,rgba(8,8,9,.12) 62%,rgba(8,8,9,0) 80%)}
+.hero .wrap{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center;width:100%;max-width:1400px;padding-top:110px;padding-bottom:110px}
+.hero .txt{max-width:600px}
+.hero h1{font-size:clamp(40px,5.4vw,76px);font-weight:800;line-height:1.02}
+.hero h1 span{display:block;font-weight:500;font-size:.5em;line-height:1.2;margin-top:14px;letter-spacing:0}
+.hero p.lead{font-size:clamp(17px,1.5vw,19px);margin:22px 0 32px;max-width:540px;color:#e9eaec}
+.hero .akcja{display:flex;flex-wrap:wrap;align-items:center;gap:16px 26px}
+.hero .akcja a.t{color:#fff;font-weight:700;text-decoration:none;font-size:17px}
+.hero .akcja a.t small{display:block;font-weight:500;font-size:13px;opacity:.75}
+.plansza{position:absolute;left:20px;right:20px;bottom:26px;z-index:3;height:18px;max-width:1360px;margin:0 auto;pointer-events:none;color:#fff}
+.pst{display:block;width:100%;height:100%;overflow:visible}
+.pst line{stroke:currentColor;stroke-width:2;opacity:.75}
+.pst line.b{opacity:.5}
+.pst line.r{stroke:var(--red);stroke-width:4;opacity:1}
+.etap-h .pst{flex:1 1 0;width:0;min-width:40px;height:16px;margin-left:12px;color:var(--ink)}
+.etap-h .pst line{opacity:.35}.etap-h .pst line.b{opacity:.25}.etap-h .pst line.r{opacity:1}
+/* 5w1 */
+.s{padding:clamp(64px,8vw,112px) 0}
+.g2{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(32px,5vw,80px);align-items:center}
+.g2>*{min-width:0}
+.intro p.l{font-size:18px;color:var(--ink2);max-width:560px;margin-top:20px}
+.piec{list-style:none;margin:28px 0 0;padding:0;border-top:1px solid var(--line)}
+.piec li{display:grid;grid-template-columns:132px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.piec b{font:700 20px/1.2 Saira,sans-serif}
+.piec span{color:var(--mut)}
+.fot{position:relative}
+.fot img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.fot::before{content:"";position:absolute;left:-14px;top:24px;bottom:-14px;width:4px;background:var(--red)}
+/* oferta */
+.oferta{background:var(--gray)}
+.ohead{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.ohead p{max-width:470px;color:var(--ink2);margin:0}
+.etap{margin-top:54px}
+.etap-h{position:relative;display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.etap-h .m{flex:none;width:14px;height:34px;background:var(--red);clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+.etap-h h3{font-size:26px}
+.etap-h p{margin:0;color:var(--mut);font-size:15px}
+.row{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.row.c4{grid-template-columns:repeat(4,1fr)}
+.card{background:#fff;display:flex;flex-direction:column;min-width:0}
+.card .body{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.card h4{font:700 20px/1.15 Saira,sans-serif;margin:0 0 8px}
+.card p{font-size:15px;color:var(--ink2);margin:0 0 14px}
+.card ul{list-style:none;margin:0 0 16px;padding:0;font-size:14.5px;color:var(--mut)}
+.card ul li{padding:5px 0;border-top:1px solid var(--line)}
+.cena{margin-top:auto;font:700 22px/1.15 Saira,sans-serif;color:var(--ink)}
+.cena small{display:block;font:500 13.5px/1.4 Manrope,sans-serif;color:var(--mut);margin-top:3px}
+.uwaga{margin:34px 0 0;font-size:14px;color:var(--mut)}
+/* karuzela */
+.car{position:relative;overflow:hidden;background:#ddd;aspect-ratio:4/3;touch-action:pan-y}
+.car .tr{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:grab}
+.car .tr::-webkit-scrollbar{display:none}
+.car .tr.drag{cursor:grabbing;scroll-snap-type:none}
+.car img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start;user-select:none;-webkit-user-drag:none}
+.car .ar{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border:0;background:rgba(255,255,255,.92);color:var(--ink);cursor:pointer;opacity:0;transition:opacity .2s;display:grid;place-items:center}
+.car .ar svg{width:16px;height:16px}
+.car .pv{left:10px}.car .nx{right:10px}
+.car:hover .ar,.car .ar:focus-visible{opacity:1}
+.car .lc{position:absolute;right:10px;bottom:10px;background:rgba(14,14,15,.78);color:#fff;font:600 12.5px/1 Manrope,sans-serif;padding:6px 9px}
+@media (hover:none){.car .ar{display:none}}
+/* rodziny */
+.rodz .g2{grid-template-columns:1fr 1.1fr}
+.rodz .car{aspect-ratio:3/2}
+.rodz p{color:var(--ink2);max-width:540px}
+.rodz p.l{font-size:18px;margin-top:20px}
+/* instruktor */
+.instr{background:var(--ink);color:#fff}
+.instr .g2{grid-template-columns:.9fr 1.1fr;align-items:start}
+.instr p{color:#c9ccd1;max-width:520px}
+.instr p.l{font-size:19px;color:#fff;margin-top:22px}
+.instr .q{border-left:4px solid var(--red);padding:4px 0 4px 20px;margin:30px 0 0;color:#fff;font:500 19px/1.45 Saira,sans-serif;max-width:520px}
+.archiwum{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:grab;padding-bottom:4px}
+.archiwum::-webkit-scrollbar{display:none}
+.archiwum.drag{cursor:grabbing;scroll-snap-type:none}
+.archiwum figure{flex:0 0 min(78%,420px);margin:0;scroll-snap-align:start}
+.archiwum img{width:100%;aspect-ratio:4/3;object-fit:cover;user-select:none;-webkit-user-drag:none}
+.archiwum figcaption{font-size:14px;color:#b9bcc2;padding-top:10px;line-height:1.45}
+.ctrl{display:flex;gap:10px;margin-top:18px}
+.ctrl button{width:46px;height:46px;border:1.5px solid currentColor;background:none;color:inherit;cursor:pointer;display:grid;place-items:center}
+.ctrl button svg{width:16px;height:16px}
+.ctrl button:hover{background:var(--red);border-color:var(--red);color:#fff}
+/* harmonogram */
+.harm .g2{align-items:start}
+table{width:100%;border-collapse:collapse;margin-top:26px;font-size:16px}
+th,td{text-align:left;padding:13px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 17px/1.3 Saira,sans-serif;width:42%}
+td{color:var(--ink2)}
+td.x{color:var(--mut)}
+.kurs-t{margin-top:30px;background:var(--gray);padding:20px 22px}
+.kurs-t h3{font-size:19px;margin-bottom:6px}
+.kurs-t p{margin:0;color:var(--ink2);font-size:15.5px}
+.miejsce h3{font-size:22px;margin-bottom:8px}
+.miejsce p{color:var(--ink2)}
+.mapa{position:relative;aspect-ratio:4/3;background:#e4e6ea;margin-top:20px}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.mapa span{position:absolute;inset:0;display:grid;place-items:center;color:var(--mut);font-size:14px}
+/* galeria */
+.gal{background:var(--gray);overflow:hidden}
+.gal .ohead{margin-bottom:30px}
+.pas{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:grab;padding:0 max(20px,calc((100vw - var(--wrap))/2 + 20px))}
+.pas::-webkit-scrollbar{display:none}
+.pas.drag{cursor:grabbing;scroll-snap-type:none}
+.pas img{flex:0 0 auto;height:clamp(240px,30vw,380px);width:auto;aspect-ratio:4/3;object-fit:cover;scroll-snap-align:center;user-select:none;-webkit-user-drag:none}
+.gal .ctrl{justify-content:flex-end}
+/* faq */
+.faq .g2{align-items:start;grid-template-columns:.8fr 1.2fr}
+details{border-bottom:1px solid var(--line)}
+details:first-child{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:20px 40px 20px 0;position:relative;font:700 18.5px/1.3 Saira,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:6px;top:50%;width:14px;height:2px;background:var(--red);box-shadow:none;transition:transform .2s}
+summary::before{content:"";position:absolute;right:12px;top:calc(50% - 6px);width:2px;height:14px;background:var(--red);transition:transform .2s}
+details[open] summary::before{transform:scaleY(0)}
+details p{color:var(--ink2);padding-right:30px}
+/* kontakt */
+.kontakt{background:var(--gray)}
+.kontakt .g2{align-items:start}
+.dane{margin-top:26px;font-size:17px}
+.dane a{text-decoration:none;font-weight:700}
+.dane .big{display:block;font:700 clamp(28px,3.4vw,40px)/1.1 Saira,sans-serif;margin:4px 0 6px}
+.dane p{color:var(--ink2)}
+form{background:#fff;padding:clamp(22px,3vw,36px)}
+form h3{font-size:24px;margin-bottom:6px}
+form p.s2{color:var(--mut);font-size:15px;margin-bottom:18px}
+label{display:block;font-weight:700;font-size:14.5px;margin:14px 0 6px}
+input,select,textarea{width:100%;font:16px Manrope,sans-serif;padding:13px 14px;border:1.5px solid #c9cdd3;background:#fff;color:var(--ink);border-radius:0}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.zg{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:13.5px;color:var(--mut);margin-top:16px}
+.zg input{width:18px;height:18px;flex:none;margin-top:2px}
+form .btn{margin-top:20px}
+.ok{display:none;margin-top:14px;font-weight:700;color:var(--ink)}
+/* stopka */
+footer{background:var(--ink);color:#c3c6cb;font-size:15px;padding:56px 0 28px}
+footer .fg{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px}
+footer .logo{color:#fff}
+footer h4{font:700 16px/1.2 Saira,sans-serif;color:#fff;margin:4px 0 12px}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin:6px 0}
+footer a{text-decoration:none}
+footer a:hover{color:#fff}
+footer .dol{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid #2a2c30;margin-top:40px;padding-top:22px;font-size:14px}
+
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+
+/* cookies */
+.cookies{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;max-width:560px;background:#fff;color:var(--ink);box-shadow:0 6px 30px rgba(0,0,0,.18);padding:14px 16px;display:flex;gap:14px;align-items:center;font-size:13.5px;line-height:1.45}
+.cookies[hidden]{display:none}
+.cookies button{flex:none;border:0;background:var(--ink);color:#fff;font:700 14px Manrope,sans-serif;padding:10px 14px;cursor:pointer}
+.cookies button.n{background:none;color:var(--ink);border:1.5px solid var(--ink)}
+.sprzet{background:var(--gray)}
+.sprzet .g2{grid-template-columns:minmax(0,460px) 1fr}
+.sp-fot{margin:0}
+.sp-fot img{display:block;width:100%;height:auto;max-height:640px;object-fit:cover;object-position:50% 20%}
+.sprzet p.l{font-size:18px;color:var(--ink2);max-width:560px;margin-top:20px}
+.sp-lista{list-style:none;counter-reset:sp;margin:28px 0 0;padding:0;border-top:1px solid var(--line)}
+.sp-lista li{counter-increment:sp;display:grid;grid-template-columns:40px 1fr;column-gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.sp-lista li::before{content:counter(sp);grid-row:1/3;font:800 22px/1.1 Saira,sans-serif;color:var(--red)}
+.sp-lista b{font:700 18px/1.25 Saira,sans-serif}
+.sp-lista span{color:var(--mut);font-size:15.5px}
+.fot-zr{font-size:12px;opacity:.6;margin-top:10px}
+.fot-zr a{color:inherit}
+@media (max-width:1080px){
+ .row.c4{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:960px){
+ .nav{position:fixed;inset:72px 0 auto;background:#fff;color:var(--ink);flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 22px;box-shadow:0 14px 30px rgba(0,0,0,.12);transform:translateY(-8px);opacity:0;visibility:hidden;transition:.22s}
+ .nav a{padding:15px 0;border-bottom:1px solid var(--line);font-size:17px}
+ .nav .tel{justify-content:center;margin-top:16px;border:0;background:var(--red);color:#fff;padding:16px}
+ .menu-on .nav{transform:none;opacity:1;visibility:visible}
+ .menu-on .top{background:#fff;color:var(--ink)}
+ .menu-on .burger span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+ .menu-on .burger span:nth-child(2){opacity:0}
+ .menu-on .burger span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+ .burger{display:block}
+ .g2,.rodz .g2,.instr .g2,.faq .g2,.sprzet .g2{grid-template-columns:1fr}
+ .sp-fot img{max-height:520px}
+ .row,.row.c4{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:14px;margin:0 -20px;padding:0 20px}
+ .row::-webkit-scrollbar{display:none}
+ .row .card{flex:0 0 min(82%,360px);scroll-snap-align:start}
+ .fot{order:-1;margin-left:14px}
+ .fot img{aspect-ratio:4/3}
+}
+@media (max-width:760px){
+ .top .wrap{height:64px}
+ .nav{inset:64px 0 auto}
+ .logo svg{width:56px;height:26px}
+ .logo b{font-size:19px}
+ .hero::after{background:linear-gradient(180deg,rgba(8,8,9,.35) 0%,rgba(8,8,9,.2) 22%,rgba(8,8,9,.62) 46%,rgba(8,8,9,.9) 72%)}
+ .etap-h{flex-wrap:wrap}
+ .etap-h .pst{flex:0 0 100%;width:100%;margin:6px 0 0}
+ .hero picture img{object-position:50% 40%}
+ .hero .wrap{justify-content:flex-end;padding-top:96px;padding-bottom:64px}
+ .hero h1{font-size:clamp(34px,10.4vw,46px)}
+ .hero p.lead{margin:16px 0 26px;font-size:16.5px}
+ .piec li{grid-template-columns:96px 1fr;gap:12px}
+ .f2{grid-template-columns:1fr}
+ footer .fg{grid-template-columns:1fr 1fr}
+ footer .fg>div:first-child{grid-column:1/-1}
+ th{width:46%}
+ .cookies{flex-wrap:wrap}
+}
+@media (max-width:380px){.logo small{display:none}}
+
+/* podstrony */
+.ph{position:relative;background:var(--ink);color:#fff;padding:150px 0 78px;overflow:hidden}
+.ph::before{content:"";position:absolute;right:-60px;top:40px;width:420px;height:200px;background:url(img/szermierze.svg) no-repeat center/contain;opacity:.06}
+.ph .wrap{position:relative;z-index:2}
+.ph h1{font-size:clamp(36px,5.2vw,66px);font-weight:800;max-width:900px}
+.ph p.lead{font-size:clamp(17px,1.5vw,19px);color:#d9dbdf;max-width:640px;margin:20px 0 0}
+.ph .fakty{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;padding:0;list-style:none}
+.ph .fakty li{border:1.5px solid rgba(255,255,255,.35);padding:8px 13px;font-weight:600;font-size:14.5px}
+.okr{font-size:14px;color:#aeb2b8;margin-bottom:18px}
+.okr a{color:#fff;text-decoration:none}.okr a:hover{color:var(--red)}
+.ph .plansza{bottom:22px}
+.op .g2{align-items:start}
+.op h2{font-size:clamp(28px,3.4vw,40px)}
+.op p.l{font-size:18px;color:var(--ink2);margin-top:20px}
+.op ul.pkt{list-style:none;margin:22px 0 0;padding:0;border-top:1px solid var(--line)}
+.op ul.pkt li{padding:12px 0 12px 28px;border-bottom:1px solid var(--line);position:relative;color:var(--ink2)}
+.op ul.pkt li::before{content:"";position:absolute;left:0;top:21px;width:14px;height:3px;background:var(--red)}
+.cbox{background:var(--gray);padding:22px 24px;margin-top:26px}
+.cbox .cena{font-size:28px}
+.cbox .akcja{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:18px}
+.cbox .akcja a.t{text-decoration:none;font-weight:700;font-size:17px}
+.cbox .akcja a.t small{display:block;font-weight:500;font-size:13px;color:var(--mut)}
+.op .car{aspect-ratio:4/3}
+.op-boki{position:sticky;top:96px}
+.inne{background:var(--gray)}
+.inne h2{margin-bottom:26px}
+.lin{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.lin a{display:block;background:#fff;padding:18px 20px;text-decoration:none;border-left:4px solid transparent;transition:border-color .2s}
+.lin a:hover{border-left-color:var(--red)}
+.lin b{display:block;font:700 18px/1.2 Saira,sans-serif}
+.lin span{display:block;color:var(--mut);font-size:14.5px;margin-top:4px}
+.cta{background:#1d1f23;color:#fff;border-bottom:4px solid var(--red)}
+.cta .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+.cta h2{font-size:clamp(26px,3vw,38px)}
+.cta p{color:#c9ccd1;margin:8px 0 0}
+.cta .akcja{display:flex;flex-wrap:wrap;align-items:center;gap:16px 26px}
+.cta a.t{color:#fff;text-decoration:none;font-weight:700;font-size:17px}
+.cta a.t small{display:block;font-weight:500;font-size:13px;opacity:.75}
+.tekst{max-width:780px}
+.tekst h2{font-size:clamp(26px,3vw,36px);margin:44px 0 14px}
+.tekst h2:first-child{margin-top:0}
+.tekst p,.tekst li{color:var(--ink2)}
+.tekst ol,.tekst ul{padding-left:22px}
+.tekst li{margin-bottom:8px}
+.trzy{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:10px}
+.trzy>div{background:var(--gray);padding:22px}
+.trzy h3{margin-bottom:8px}
+.trzy p{font-size:15.5px;margin:0}
+.trzy .wyr{background:var(--ink);color:#fff}.trzy .wyr p{color:#d5d7db}
+.opcje{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+.opcje>div{border:1.5px solid var(--line);padding:22px}
+.opcje b{font:800 26px/1 Saira,sans-serif;color:var(--red)}
+.opcje h3{margin:10px 0 6px}
+.opcje p{color:var(--mut);font-size:15px;margin:0 0 12px}
+.czl{columns:3;padding:0;list-style:none;margin:18px 0 0}
+.czl li{padding:6px 0;break-inside:avoid;color:var(--ink2)}
+.nav a[aria-current=page]{color:var(--red)}
+.wiecej{display:inline-block;margin-top:12px;font-weight:700;font-size:14.5px;color:var(--red);text-decoration:none}
+@media (min-width:961px) and (max-width:1240px){.nav{gap:18px}.nav a{font-size:14.5px}.logo small{display:none}}
+@media (max-width:960px){.lin,.trzy,.opcje{grid-template-columns:1fr}.op-boki{position:static}.czl{columns:2}.ph{padding:120px 0 64px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="syl" viewBox="0 0 222.9 102.9"><path fill-rule="evenodd" d="M215.8 15.9 214.6 15.0 210.6 15.1 208.8 16.6 204.2 18.9 202.6 19.1 200.8 20.0 183.1 20.0 181.2 19.1 179.6 18.9 178.2 18.1 176.1 18.0 173.8 17.0 167.2 17.0 166.1 16.2 166.1 15.4 166.9 13.8 166.9 7.1 166.5 6.1 165.8 5.4 163.2 4.1 161.6 3.9 159.8 3.0 151.6 3.1 149.4 5.1 148.1 7.6 148.0 11.8 147.0 14.1 147.1 18.2 148.2 20.4 149.1 21.1 149.2 22.0 145.1 26.6 144.9 30.2 144.1 31.6 143.6 33.8 142.1 35.6 141.6 37.8 138.8 40.6 135.8 42.0 131.6 41.9 128.2 40.1 126.6 39.9 124.6 39.0 123.4 39.2 121.2 40.9 119.6 40.9 112.2 37.1 107.6 35.9 106.4 34.6 107.2 32.1 111.5 27.8 112.8 25.5 117.6 20.8 119.8 17.5 125.6 11.8 127.8 8.5 134.4 1.9 134.6 0.6 133.5 0.0 132.6 0.2 131.1 2.4 124.2 9.1 122.1 12.4 116.2 18.1 114.1 21.4 108.4 27.1 107.1 29.4 102.4 33.8 101.4 33.8 99.8 33.0 97.1 33.0 94.8 32.0 91.1 32.0 88.8 31.0 82.2 31.0 81.2 30.4 81.1 29.8 81.6 29.1 83.2 28.8 85.8 27.5 86.5 26.8 88.8 22.2 89.0 20.6 89.9 18.8 89.9 14.1 89.5 13.1 87.2 11.1 85.1 11.0 82.8 10.0 78.1 10.0 75.6 9.0 74.6 9.1 72.9 10.0 72.1 10.8 70.9 15.2 69.0 19.0 67.6 20.0 65.6 19.9 63.8 19.0 59.1 19.0 56.8 20.0 53.1 20.0 51.2 20.9 49.1 21.0 46.8 20.0 38.1 20.0 35.8 19.0 31.1 19.0 29.2 19.5 27.8 18.4 25.2 17.1 19.9 17.1 19.2 17.6 19.5 19.1 19.2 21.2 22.2 23.4 24.1 22.9 25.8 22.9 26.9 23.4 29.6 25.8 35.8 25.9 44.1 28.9 46.8 28.9 49.1 29.9 53.8 30.0 54.2 30.4 54.4 31.0 53.6 32.8 52.4 34.1 51.6 35.8 49.4 38.1 48.6 39.8 46.9 41.5 44.6 42.1 43.2 42.9 41.6 43.1 39.4 45.1 37.5 48.2 36.8 54.2 36.0 54.9 34.0 55.5 31.1 58.6 31.0 61.8 31.5 63.1 31.2 64.5 30.6 65.8 29.4 67.1 27.6 70.8 26.4 72.1 25.6 73.8 22.5 76.8 20.6 77.1 18.1 78.4 16.4 80.1 15.8 81.4 14.2 82.5 12.8 84.8 8.8 88.6 7.1 89.4 0.4 96.1 0.0 97.1 0.1 102.0 1.2 102.9 4.8 102.9 5.9 102.4 6.5 101.8 8.2 98.1 10.5 95.1 11.8 94.5 15.1 91.2 22.8 87.5 25.4 85.1 27.2 84.8 29.8 83.5 31.1 82.2 32.8 81.5 34.1 80.2 35.4 79.6 36.2 78.1 41.1 73.2 42.8 72.5 46.5 68.8 47.2 67.1 49.0 65.4 50.6 64.9 52.6 65.8 54.2 66.0 55.6 66.8 57.8 66.9 59.6 67.8 61.8 67.9 64.1 68.9 66.8 68.9 69.1 69.9 72.2 70.0 75.6 71.8 77.9 72.4 78.9 73.6 79.0 75.8 79.9 77.6 80.1 80.2 82.4 84.8 83.6 86.1 87.9 94.6 88.0 95.8 87.0 98.1 87.0 100.8 87.4 101.8 89.1 102.9 103.6 102.9 104.2 102.6 104.9 101.6 104.9 100.2 104.4 99.2 102.2 98.1 100.6 97.9 98.1 96.6 95.2 93.8 94.0 91.2 93.8 89.6 92.0 85.2 91.9 83.1 90.9 80.8 90.8 77.6 89.0 74.2 88.8 72.6 87.0 69.2 86.8 67.6 84.6 63.5 81.1 61.6 77.8 58.4 74.1 56.6 72.8 55.4 68.2 53.1 66.9 52.8 66.5 51.9 67.2 50.1 69.1 48.2 74.6 45.4 75.6 46.1 80.4 55.8 81.0 56.4 82.1 56.9 85.8 56.9 87.6 56.0 89.2 55.8 91.8 54.5 93.1 53.2 96.8 51.5 101.5 46.8 101.9 45.8 101.9 42.1 101.4 40.2 103.2 37.4 104.6 36.9 108.6 38.8 110.2 39.0 113.6 40.8 115.2 41.0 121.0 43.9 121.9 44.8 122.1 46.2 123.1 47.5 126.1 48.9 129.8 48.9 131.6 48.0 132.6 47.9 135.1 48.9 143.0 49.0 144.4 48.1 146.6 47.6 150.5 43.8 151.2 42.1 152.2 41.4 153.6 42.1 154.1 44.2 154.9 45.6 154.9 47.1 154.0 47.9 152.6 48.1 150.8 49.0 146.8 49.0 145.1 49.9 142.9 49.9 141.5 50.8 139.4 51.2 137.4 53.1 136.9 55.2 135.4 57.1 131.1 65.6 130.9 67.2 130.1 68.6 128.9 73.2 127.1 76.6 126.9 78.2 124.8 80.6 121.8 82.0 120.1 82.0 117.8 81.0 114.2 81.0 113.2 81.6 113.0 83.8 113.4 84.8 116.1 87.5 117.8 88.2 122.1 91.5 126.6 93.8 128.6 93.9 129.6 93.4 130.8 91.2 131.0 89.6 131.8 88.2 132.0 84.6 134.2 80.1 135.5 78.8 138.2 74.1 140.5 71.8 141.8 69.2 142.0 67.6 143.1 65.5 143.9 64.9 146.1 63.9 154.8 63.9 157.1 64.9 162.8 64.9 164.6 64.0 165.6 63.9 167.6 64.8 169.2 65.0 174.8 68.2 177.1 70.5 178.8 71.2 186.1 78.5 193.8 82.2 198.1 86.5 202.8 89.2 206.6 93.1 207.0 94.1 207.0 97.6 207.5 98.6 209.6 99.8 212.2 100.0 214.6 101.8 216.8 101.9 219.1 102.9 221.2 102.8 222.5 101.8 222.9 100.8 222.9 98.1 222.5 97.1 220.8 95.4 219.1 94.6 216.2 91.8 215.5 90.4 213.0 89.5 208.2 84.8 207.5 83.1 206.2 81.8 205.5 80.1 204.2 78.8 203.5 77.1 201.8 75.4 200.1 74.6 199.2 73.8 198.6 72.5 197.1 71.4 196.5 70.1 193.2 66.8 190.5 62.1 188.2 59.8 185.5 55.1 183.2 52.8 182.8 50.6 181.9 48.8 181.8 46.6 178.2 42.8 177.0 40.2 176.8 38.6 175.9 36.8 175.9 34.1 174.9 31.8 175.0 30.8 175.9 30.0 178.8 29.9 181.1 28.9 184.8 28.9 187.1 27.9 195.8 27.9 198.1 26.9 201.8 26.9 203.6 26.0 206.2 25.8 208.8 24.5 212.1 21.2 215.5 19.5 215.9 18.6ZM83.5 33.8 84.1 33.0 85.1 33.0 87.1 33.9 92.8 33.9 95.1 34.9 98.2 35.0 99.6 35.8 100.2 36.4 100.2 37.0 99.5 37.8 97.2 38.0 96.2 38.6 95.6 40.8 94.4 42.1 92.4 45.8 88.8 47.6 87.8 47.8 86.8 46.8 86.0 45.2 85.8 43.6 85.0 42.2 84.9 40.1 83.9 37.8 83.9 35.1Z"/></symbol><symbol id="strz" viewBox="0 0 22 10"><path d="M0 5h20M15 1l5 4-5 4" fill="none" stroke="currentColor" stroke-width="2"/></symbol></svg>
+
+<header class="top" id="top">
+ <div class="wrap">
+  <a class="logo" href="./" aria-label="szermierka4u - strona główna"><svg aria-hidden="true"><use href="#syl"/></svg><span><b>szermierka4u</b><small>Elite Fencing Club Wrocław</small></span></a>
+  <nav class="nav" id="nav">
+   <a href="oferta">Kursy i treningi</a>
+   <a href="klub-efc">Klub EFC</a>
+   <a href="harmonogram">Harmonogram</a>
+   <a href="o-szermierce">O szermierce</a>
+   <a href="instruktor">Instruktor</a>
+   <a href="pytania">Pytania</a>
+   <a href="kontakt">Kontakt</a>
+   <a class="tel" href="tel:+48601471311"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.6 1.5l2.3 2.8-1.2 2c.9 2 2.6 3.7 4.6 4.6l2-1.2 2.8 2.3-1.3 2.5C7.6 14.3 1.7 8.4 1.2 3.4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>601 471 311</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+ </div>
+</header>
+
+<main>
+<section class="ph">
+ <div class="wrap">
+  <div class="okr"><a href="./">Strona główna</a> / <a href="oferta">Kursy i treningi</a> / ABC szermierki</div>
+  <h1>ABC szermierki: pierwsze zajęcia ze szpadą</h1>
+  <p class="lead">Jednorazowe spotkanie dla początkujących. Poznajesz szermierkę i od razu ćwiczysz ze szpadą, zanim zdecydujesz się na kurs.</p>
+  <ul class="fakty"><li>60 minut</li><li>grupa od 4 osób</li><li>50 zł / os.</li></ul>
+ </div>
+ <div class="plansza"><svg class="pst" aria-hidden="true"><line x1="0" x2="100%" y1="50%" y2="50%" class="b"/><line x1="0" x2="14.3%" y1="50%" y2="50%" class="r"/><line x1="85.7%" x2="100%" y1="50%" y2="50%" class="r"/><line x1="0.15%" x2="0.15%" y1="0" y2="100%"/><line x1="14.3%" x2="14.3%" y1="15%" y2="85%"/><line x1="35.7%" x2="35.7%" y1="15%" y2="85%"/><line x1="50%" x2="50%" y1="0" y2="100%"/><line x1="64.3%" x2="64.3%" y1="15%" y2="85%"/><line x1="85.7%" x2="85.7%" y1="15%" y2="85%"/><line x1="99.85%" x2="99.85%" y1="0" y2="100%"/></svg></div>
+</section>
+
+<section class="s op">
+ <div class="wrap g2">
+  <div>
+   <h2>Jak wyglądają zajęcia</h2>
+   <p class="l">Na spotkaniu instruktor pokazuje, na czym polega szermierka na szpady sportowe, jak stanąć w postawie szermierczej i jak bezpiecznie posługiwać się bronią. Potem każdy ćwiczy sam: kroki, wypad i pierwsze pchnięcia.</p>
+   <p>To dobry pomysł na sprawdzenie, czy szermierka jest dla Ciebie, a także na spotkanie firmowe albo wyjście ze znajomymi. Wystarczy strój do sportów halowych, sprzęt szermierczy wypożyczamy na miejscu.</p>
+   <ul class="pkt"><li>60 minut zajęć z instruktorem</li><li>Grupa od 4 osób</li><li>Sala WKSz Kolejarz, ul. Krasińskiego 30B, albo sala zamawiającego</li><li>Strój do sportów halowych, sprzęt szermierczy na miejscu</li><li>Termin do uzgodnienia telefonicznie</li></ul>
+   <div class="cbox"><div class="cena">50 zł / os.<small>60 zł / os. w sali zamawiającego, plus koszt dojazdu</small></div><div class="akcja"><a class="btn" href="kontakt">Zapisz się <svg aria-hidden="true"><use href="#strz"/></svg></a><a class="t" href="tel:+48601471311"><small>albo zadzwoń</small>601 471 311</a></div></div>
+  </div>
+  <div class="op-boki"><div class="car"><div class="tr"><img src="img/abc1-720.webp" srcset="img/abc1-420.webp 420w, img/abc1-720.webp 720w" sizes="(max-width:960px) 82vw, 400px" width="720" height="540" loading="lazy" alt="Pierwsze ćwiczenia ze szpadą"><img src="img/abc2-720.webp" srcset="img/abc2-420.webp 420w, img/abc2-720.webp 720w" sizes="(max-width:960px) 82vw, 400px" width="720" height="502" loading="lazy" alt="Ćwiczenie w parze z instruktorem"></div></div></div>
+ </div>
+</section>
+
+<section class="s inne">
+ <div class="wrap">
+  <h2>Pozostałe zajęcia</h2>
+  <div class="lin"><a href="pojedynek"><b>Walka szermiercza</b><span>100 zł / os.</span></a><a href="bon-podarunkowy"><b>Bon podarunkowy na szermierkę</b><span>Wartość do wyboru</span></a><a href="kurs-grupowy"><b>Kurs grupowy szermierki na szpady sportowe</b><span>800 zł / os.</span></a><a href="kurs-indywidualny"><b>Kurs indywidualny szermierki na szpady sportowe</b><span>1 500 - 1 800 zł</span></a><a href="szkolenie-weekendowe"><b>Weekendowe szkolenie szermiercze z noclegiem</b><span>Cena indywidualna</span></a><a href="treningi-dla-zaawansowanych"><b>Treningi szermiercze dla zaawansowanych</b><span>160 zł / mies.</span></a><a href="lekcje-indywidualne"><b>Lekcje indywidualne doskonalące</b><span>od 30 zł</span></a><a href="treningi-dla-weteranow"><b>Treningi szermiercze dla weteranów</b><span>40 zł / mies.</span></a><a href="zajecia-dla-rodzin"><b>Szermierka dla rodzin</b><span>Cena do uzgodnienia</span></a><a href="klub-efc"><b>Klub EFC</b><span>od 50 zł za wejście</span></a></div>
+ </div>
+</section>
+
+<section class="s cta">
+ <div class="wrap">
+  <div><h2>Zapisz się albo zapytaj</h2><p>Zadzwoń lub napisz, a ustalimy termin kursu, lekcji albo pojedynku.</p></div>
+  <div class="akcja"><a class="btn" href="kontakt">Formularz zapisu <svg aria-hidden="true"><use href="#strz"/></svg></a><a class="t" href="tel:+48601471311"><small>albo zadzwoń</small>601 471 311</a></div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fg">
+   <div>
+    <a class="logo" href="./"><svg aria-hidden="true"><use href="#syl"/></svg><span><b>szermierka4u</b><small>Elite Fencing Club Wrocław</small></span></a>
+    <p style="margin-top:18px;max-width:340px">Szermierka rekreacyjna na szpady sportowe dla dorosłych i rodzin.</p>
+   </div>
+   <div>
+    <h4>Zajęcia</h4>
+    <ul><li><a href="oferta">Kursy i treningi</a></li><li><a href="harmonogram">Harmonogram</a></li><li><a href="instruktor">Instruktor</a></li><li><a href="pytania">Pytania</a></li></ul>
+   </div>
+   <div>
+    <h4>Kontakt</h4>
+    <ul><li><a href="tel:+48601471311">601 471 311</a></li><li><a href="mailto:info@szermierka4u.pl">info@szermierka4u.pl</a></li><li>ul. Krasińskiego 30B, Wrocław</li></ul>
+   </div>
+  </div>
+  <div class="dol"><span>© <span id="rok">2026</span> szermierka4u.pl · PW CERTUS Tomasz Gorząd · <a href="#">Polityka prywatności</a></span><a class="wylinka-badge" href="https://wylinka.pl/?utm_source=szermierka4u.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a></div>
+  <p class="fot-zr">Zdjęcia poglądowe szpadzistów: <a href="https://commons.wikimedia.org/wiki/File:Fencing_in_Greece._Epee_at_Athenaikos_Fencing_Club._Agapitos_Papadimitriou_on_the_right.jpg" rel="noopener">George E. Koronaios</a>, Wikimedia Commons, CC BY-SA 4.0 (wersja czarno-biała); <a href="https://commons.wikimedia.org/wiki/File:Soma_Somody_Hungarian_%C3%A9p%C3%A9e_fencer_02.jpg" rel="noopener">Somodyz</a>, Wikimedia Commons, CC0.</p>
+ </div>
+</footer>
+
+<div class="cookies" id="cookies" hidden><span>Używamy plików cookies do działania strony i mapy Google.</span><button class="n" data-c="0">Tylko niezbędne</button><button data-c="1">Akceptuję</button></div>
+<script>
+(function(){var c=document.getElementById('cookies');try{if(!localStorage.getItem('ck'))c.hidden=false}catch(e){c.hidden=false}c.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;try{localStorage.setItem('ck',b.dataset.c)}catch(e){}c.hidden=true})})();
+</script>
+<script defer src="app.js"></script>
+</body>
+</html>
